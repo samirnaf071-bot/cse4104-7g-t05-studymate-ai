@@ -4,9 +4,7 @@
 
 CSE 4104 – Software Development III | Northern University of Business and Technology, Khulna
 
-> **Status:** Week 4 – System design and software architecture completed (architecture, ER diagram, use cases, activity diagrams, API design and AI workflow). UI design and development follow.
-
----
+> ---**Status:** Week 5 – UI/UX design and development planning completed (wireframes for 11 screens, user flow, development roadmap, team task distribution and technology setup). Development starts in Week 6 with the database schema, authentication and core APIs.
 
 ## Team Information
 
