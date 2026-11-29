@@ -129,9 +129,36 @@ cse4104-7g-t05-studymate-ai/
 
 `main` (stable) · `development` · `frontend` · `backend` · `ai-integration`
 
+
+## UI/UX Design (Week 05)
+
+Figma: https://www.figma.com/design/bAEJH75taCjUPT2wwIBIYN/CSE4104-7G-T05-StudyMate-AI.?node-id=0-1&t=ZFfYHbuJ3uU62Kpf-1
+
+Design document: `design/CSE4104-7G-T05_UIDesign.pdf`
+
+## Development Plan
+
+| Week | Work | Responsible |
+|---|---|---|
+| 06 | Database schema, authentication, subjects, topics, exams APIs | Marshia, Biplobi |
+| 07 | Frontend pages and API integration | Zakia |
+| 08 | AI integration (plan, re-plan, summary, quiz) | Samir, Biplobi |
+| 09 | Dashboard, weak topics, feature completion | All |
+| 10 | Testing and debugging | All |
+| 11 | Deployment (Vercel, Render, Supabase) | Biplobi, Samir |
+| 12 | Final report, user manual, API documentation | All |
+| 13 | Presentation and demo preparation | All |
+| 14 | Final presentation and viva | All |
+
+
 ## Getting Started
 
-Setup and installation instructions will be added when the first version of the backend and frontend is committed.
+1. Clone: `git clone https://github.com/samirnaf071-bot/cse4104-7g-t05-studymate-ai.git`
+2. Backend: `cd backend`, `npm install`, copy `.env.example` to `.env` and fill the values, `npm run dev`
+3. Frontend: `cd frontend`, `npm install`, `npm run dev`
+4. Database: run `database/schema.sql` in the Supabase SQL editor
+
+Environment variables (never commit `.env`): `DATABASE_URL`, `JWT_SECRET`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `FRONTEND_ORIGIN`
 
 Copy `backend/.env.example` to `backend/.env` and fill in your own values. Never commit real keys.
 
